@@ -1,0 +1,50 @@
+.card {
+display: inline-block;
+max-width: 300px;
+border: 1px solid #000;
+box-shadow: 0 0 8px #959595;
+}
+
+.card .image {
+    width: 100%;
+}
+
+.card .info {
+    padding: 1rem 2rem 2rem; /* arriba izq-der abajo*/
+}
+
+.card .info .title {
+    font-family: Roboto, sans-serif;
+    font-size: 1.5rem;
+    margin-top: 0;
+}
+
+.card .info .botton-more {
+font-family: Roboto, sans-serif;
+font-size: 0.75rem;
+padding: 10px 15px;
+text-decoration: none;
+background-color: green;
+color: #fff;
+border-radius: 4px;
+transition: all 0.3s ease;
+}
+
+.card .info .botton-more:hover {
+    background: darkgreen;
+}
+
+.card .info .botton-author {
+font-family: Roboto, sans-serif;
+font-size: 0.75rem;
+padding: 10px 15px;
+text-decoration: none;
+background-color: crimson;
+color: white;
+border-radius: 4px;
+transition: all 0.3s ease;
+}
+
+.card .info .botton-author:hover {
+    background: darkred;
+}

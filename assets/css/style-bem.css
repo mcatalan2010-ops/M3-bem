@@ -1,0 +1,55 @@
+.card {
+display: inline-block;
+max-width: 300px;
+border: 1px solid #000;
+box-shadow: 0 0 8px #959595;
+}
+
+.card__image {
+    width: 100%;
+    }
+
+    /* elements */
+.card__image {
+    width: 100%;
+}
+
+.card__info {
+    padding: 1rem 2rem 2rem;
+    background: #fff;
+    text-align: center;
+    }
+
+.card__title {
+    font-family: roboto, sans-serif;
+    font-size: 1.5rem;
+    margin-top: 0;
+}
+
+.card__button  {
+    font-family: Roboto, sans-serif;
+    font-size: 0.75rem;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+
+}
+
+/* modifiers */
+.card__button--more {
+    background: green;
+} 
+
+.card__button--more:hover {
+    background: darkgreen;
+} 
+
+.card__button--author {
+    background: crimson;
+}
+
+.card__button--author:hover {
+    background: darkred;
+}
